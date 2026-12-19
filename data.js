@@ -73,7 +73,8 @@ const PORTFOLIO_DATA = {
       url: "https://github.com/CC-CoderCharu/Hospital-DBMS",
       featured: false,
     },
-    {
+    
+    /*{
       title: "MongoDB Training & DevOps Labs",
       category: "systems",
       badge: "Training & Labs",
@@ -82,7 +83,7 @@ const PORTFOLIO_DATA = {
       tech: ["MongoDB", "DevOps", "Java", "HTML"],
       url: "https://github.com/CC-CoderCharu/MongoDB_24BCE7597_Charu",
       featured: false,
-    },
+    },*/
   ],
 
   experience: [
